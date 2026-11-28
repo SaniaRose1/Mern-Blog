@@ -6,7 +6,7 @@ export function PostList({ posts = [] }) {
     return (
  <div>
     <hr></hr>
-    <h1>My Posts</h1>
+    <h1 style={{color:"purple" , fontStyle:"italic" , fontSize:"60px" , backgroundColor:"lightyellow"}}>My Posts</h1>
  {posts.map((post) => (
  <Post {...post} key={post._id} />
  ))}

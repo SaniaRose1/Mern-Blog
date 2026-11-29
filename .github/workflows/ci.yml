@@ -1,5 +1,4 @@
 name: MERN Blog CI
-
 on:
   push:
     branches: [main]

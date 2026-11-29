@@ -25,8 +25,8 @@ export function CreatePost() {
     }
 
     return (
-        <form onSubmit={handleSubmit} style={{backgroundColor:"lightgreen"  , color:"purple" , fontSize:"20px" , fontWeight:"bold"}}>
-            <h1 style={{color:"red" , fontStyle:"italic" , fontSize:"60px"}}>CREATE POSTS</h1>
+        <form onSubmit={handleSubmit} style={{backgroundColor:"lightyellow"  , color:"red" , fontSize:"20px" , fontWeight:"bold"}}>
+            <h1 style={{color:"purple" , fontStyle:"italic" , fontSize:"60px"}}>CREATE POSTS</h1>
             <div>
                 <label htmlFor='create-title'>Title: </label>
                 <input
@@ -69,7 +69,7 @@ export function CreatePost() {
                 type='submit'
                 value={createPostMutation.isPending ? 'Creating...' : 'Create'}
                 disabled={!title || createPostMutation.isPending}
-                style={{height:"40px" , width:"150px" , backgroundColor:"red" , color:"green" , borderRadius:"10px" , fontSize:"20px" , fontWeight:"bold"}}
+                style={{height:"40px" , width:"150px" , backgroundColor:"green" , color:"red" , borderRadius:"10px" , fontSize:"20px" , fontWeight:"bold"}}
             />
             
             {createPostMutation.isError && (

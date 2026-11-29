@@ -2,7 +2,7 @@ import PropTypes from 'prop-types'
 
 export function PostFilter({ field , value, onChange }) {
  return (
- <div style={{backgroundColor:"lightgreen"  , color:"purple" , fontSize:"20px" , fontWeight:"bold"}}>
+ <div style={{backgroundColor:"lightyellow"  , color:"red" , fontSize:"20px" , fontWeight:"bold"}}>
  <label htmlFor={`filter-${field}`}>{field}: </label>
  <input
  type='text'
